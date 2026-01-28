@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+  <div class="view-toggle">
+    <button onclick="setGrid()">Grid View</button>
+    <button onclick="setList()">List View</button>
+  </div>
+
+  <div id="articles" class="grid-view">
+
+    <div class="article-card">
+      <img src="https://picsum.photos/400/200" alt="">
+      <div class="content">
+        <div class="tags">
+          <span>Tech</span>
+          <span>AI</span>
+        </div>
+        <h3>How AI is Changing the World</h3>
+        <p>This article explains how artificial intelligence is shaping our future.</p>
+        <button class="donate">Donate</button>
+      </div>
+    </div>
+
+    <div class="article-card">
+      <img src="https://picsum.photos/401/200" alt="">
+      <div class="content">
+        <div class="tags">
+          <span>Health</span>
+          <span>Life</span>
+        </div>
+        <h3>Healthy Life Tips</h3>
+        <p>Simple daily habits that improve your health.</p>
+        <button class="donate">Donate</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+    <script src="app.js"></script>
+</body>
+</html>

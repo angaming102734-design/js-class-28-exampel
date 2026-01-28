@@ -1,0 +1,87 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+.view-toggle {
+  text-align: right;
+  margin-bottom: 15px;
+}
+
+.view-toggle button {
+  padding: 6px 12px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+#articles {
+  display: grid;
+  gap: 20px;
+}
+
+.grid-view {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.list-view {
+  grid-template-columns: 1fr;
+}
+
+.article-card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.article-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.article-card img {
+  width: 100%;
+  height: auto;
+}
+
+.content {
+  padding: 15px;
+}
+
+.tags span {
+  background: #e0ecff;
+  color: #2b5cff;
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-right: 5px;
+}
+
+h3 {
+  margin: 10px 0 5px;
+}
+
+p {
+  font-size: 14px;
+  color: #555;
+}
+
+.donate {
+  margin-top: 10px;
+  padding: 6px 14px;
+  border: none;
+  background: #ff5c5c;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.donate:hover {
+  background: #e54848;
+}
